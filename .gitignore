@@ -1,0 +1,26 @@
+# New runs, reproductions, regenerated scenarios, the spend ledger of new live runs
+# (never committed alongside the frozen data)
+runs/
+
+# Outputs of the original entry points, which write next to the frozen data
+results/*/dryrun-*/
+results/*/smoke/
+results/*/baselines.json
+ledger/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# OS
+.DS_Store

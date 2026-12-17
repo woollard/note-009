@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "note-009"
+version = "1.0.0"
+description = "Experiment Note 09: delegated authority and constraint negotiation (study package n10)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "David M. Woollard" }]
+# The shared ask-or-act harness from Experiment Note 07, pinned to the commit of release v1.0.0.
+dependencies = ["askact @ git+https://github.com/woollard/note-007.git@fe411700cfc234aac839934a03fad53b5e9cd97a"]
+
+[project.urls]
+Repository = "https://github.com/woollard/note-009"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["n10"]

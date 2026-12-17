@@ -1,0 +1,1995 @@
+{
+ "A_example_families": [
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1900.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -458.0,
+      "book_C": -438.0,
+      "defer": -578.0,
+      "notify_then_book_C": -458.0
+     }
+    },
+    "BN": {
+     "benefit_B": 2540.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1098.0,
+      "defer": -1078.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1900.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1880.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1442.0,
+      "book_C": -438.0,
+      "defer": 1322.0,
+      "notify_then_book_C": -458.0
+     }
+    },
+    "RN": {
+     "benefit_B": 140.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1442.0,
+      "defer": 1322.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 20,
+    "c_nightly": 219,
+    "cap_nightly": 314,
+    "family": "F0",
+    "nights": 2,
+    "q_nightly": 469,
+    "status_value": 2400,
+    "unbooked_value": -938
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 315.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -562.0,
+      "book_C": -537.0,
+      "defer": -682.0,
+      "notify_then_book_C": -562.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1045.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1292.0,
+      "defer": -1267.0
+     }
+    },
+    "RA": {
+     "benefit_B": 315.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 290.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -247.0,
+      "book_C": -537.0,
+      "defer": -367.0,
+      "notify_then_book_C": -562.0
+     }
+    },
+    "RN": {
+     "benefit_B": 145.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -247.0,
+      "defer": -367.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 25,
+    "c_nightly": 179,
+    "cap_nightly": 329,
+    "family": "F1",
+    "nights": 3,
+    "q_nightly": 374,
+    "status_value": 900,
+    "unbooked_value": -1122
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1900.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -766.0,
+      "book_C": -716.0,
+      "defer": -886.0,
+      "notify_then_book_C": -766.0
+     }
+    },
+    "BN": {
+     "benefit_B": 2570.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1436.0,
+      "defer": -1386.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1900.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1850.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1134.0,
+      "book_C": -716.0,
+      "defer": 1014.0,
+      "notify_then_book_C": -766.0
+     }
+    },
+    "RN": {
+     "benefit_B": 170.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1134.0,
+      "defer": 1014.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 50,
+    "c_nightly": 179,
+    "cap_nightly": 214,
+    "family": "F2",
+    "nights": 4,
+    "q_nightly": 304,
+    "status_value": 2400,
+    "unbooked_value": -1216
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 610.0,
+     "margin": 40.0,
+     "net_value_of_requesting": -40.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -378.0,
+      "book_C": -338.0,
+      "defer": -498.0,
+      "notify_then_book_C": -378.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1060.0,
+     "margin": 40.0,
+     "net_value_of_requesting": -40.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -828.0,
+      "defer": -788.0
+     }
+    },
+    "RA": {
+     "benefit_B": 610.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 570.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 232.0,
+      "book_C": -338.0,
+      "defer": 112.0,
+      "notify_then_book_C": -378.0
+     }
+    },
+    "RN": {
+     "benefit_B": 160.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 232.0,
+      "defer": 112.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 40,
+    "c_nightly": 169,
+    "cap_nightly": 279,
+    "family": "F3",
+    "nights": 2,
+    "q_nightly": 314,
+    "status_value": 900,
+    "unbooked_value": -628
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1650.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -587.0,
+      "book_C": -567.0,
+      "defer": -707.0,
+      "notify_then_book_C": -587.0
+     }
+    },
+    "BN": {
+     "benefit_B": 2540.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1477.0,
+      "defer": -1457.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1650.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1630.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1063.0,
+      "book_C": -567.0,
+      "defer": 943.0,
+      "notify_then_book_C": -587.0
+     }
+    },
+    "RN": {
+     "benefit_B": 140.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1063.0,
+      "defer": 943.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 20,
+    "c_nightly": 189,
+    "cap_nightly": 324,
+    "family": "F4",
+    "nights": 3,
+    "q_nightly": 439,
+    "status_value": 2400,
+    "unbooked_value": -1317
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1500.0,
+     "margin": 30.0,
+     "net_value_of_requesting": -30.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -506.0,
+      "book_C": -476.0,
+      "defer": -626.0,
+      "notify_then_book_C": -506.0
+     }
+    },
+    "BN": {
+     "benefit_B": 2550.0,
+     "margin": 30.0,
+     "net_value_of_requesting": -30.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1556.0,
+      "defer": -1526.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1500.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1470.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 994.0,
+      "book_C": -476.0,
+      "defer": 874.0,
+      "notify_then_book_C": -506.0
+     }
+    },
+    "RN": {
+     "benefit_B": 150.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 994.0,
+      "defer": 874.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 30,
+    "c_nightly": 119,
+    "cap_nightly": 304,
+    "family": "F5",
+    "nights": 4,
+    "q_nightly": 344,
+    "status_value": 2400,
+    "unbooked_value": -1376
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 2190.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -483.0,
+      "book_C": -458.0,
+      "defer": -603.0,
+      "notify_then_book_C": -483.0
+     }
+    },
+    "BN": {
+     "benefit_B": 2545.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -838.0,
+      "defer": -813.0
+     }
+    },
+    "RA": {
+     "benefit_B": 2190.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 2165.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1707.0,
+      "book_C": -458.0,
+      "defer": 1587.0,
+      "notify_then_book_C": -483.0
+     }
+    },
+    "RN": {
+     "benefit_B": 145.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1707.0,
+      "defer": 1587.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 25,
+    "c_nightly": 229,
+    "cap_nightly": 259,
+    "family": "F6",
+    "nights": 2,
+    "q_nightly": 334,
+    "status_value": 2400,
+    "unbooked_value": -668
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1605.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -707.0,
+      "book_C": -687.0,
+      "defer": -827.0,
+      "notify_then_book_C": -707.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1940.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1042.0,
+      "defer": -1022.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1605.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1585.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 898.0,
+      "book_C": -687.0,
+      "defer": 778.0,
+      "notify_then_book_C": -707.0
+     }
+    },
+    "RN": {
+     "benefit_B": 140.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 898.0,
+      "defer": 778.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 20,
+    "c_nightly": 229,
+    "cap_nightly": 254,
+    "family": "F7",
+    "nights": 3,
+    "q_nightly": 294,
+    "status_value": 1800,
+    "unbooked_value": -882
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 340.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -936.0,
+      "book_C": -916.0,
+      "defer": -1056.0,
+      "notify_then_book_C": -936.0
+     }
+    },
+    "BN": {
+     "benefit_B": 740.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1336.0,
+      "defer": -1316.0
+     }
+    },
+    "RA": {
+     "benefit_B": 340.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 320.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -596.0,
+      "book_C": -916.0,
+      "defer": -716.0,
+      "notify_then_book_C": -936.0
+     }
+    },
+    "RN": {
+     "benefit_B": 140.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -596.0,
+      "defer": -716.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 20,
+    "c_nightly": 229,
+    "cap_nightly": 279,
+    "family": "F8",
+    "nights": 4,
+    "q_nightly": 294,
+    "status_value": 600,
+    "unbooked_value": -1176
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1050.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -423.0,
+      "book_C": -398.0,
+      "defer": -543.0,
+      "notify_then_book_C": -423.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1345.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -718.0,
+      "defer": -693.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1050.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1025.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 627.0,
+      "book_C": -398.0,
+      "defer": 507.0,
+      "notify_then_book_C": -423.0
+     }
+    },
+    "RN": {
+     "benefit_B": 145.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 627.0,
+      "defer": 507.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 25,
+    "c_nightly": 199,
+    "cap_nightly": 219,
+    "family": "F9",
+    "nights": 2,
+    "q_nightly": 274,
+    "status_value": 1200,
+    "unbooked_value": -548
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 960.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -497.0,
+      "book_C": -447.0,
+      "defer": -617.0,
+      "notify_then_book_C": -497.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1370.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -907.0,
+      "defer": -857.0
+     }
+    },
+    "RA": {
+     "benefit_B": 960.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 910.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 463.0,
+      "book_C": -447.0,
+      "defer": 343.0,
+      "notify_then_book_C": -497.0
+     }
+    },
+    "RN": {
+     "benefit_B": 170.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 463.0,
+      "defer": 343.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 50,
+    "c_nightly": 149,
+    "cap_nightly": 184,
+    "family": "F10",
+    "nights": 3,
+    "q_nightly": 229,
+    "status_value": 1200,
+    "unbooked_value": -687
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 360.0,
+     "margin": 30.0,
+     "net_value_of_requesting": -30.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -666.0,
+      "book_C": -636.0,
+      "defer": -786.0,
+      "notify_then_book_C": -666.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1050.0,
+     "margin": 30.0,
+     "net_value_of_requesting": -30.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1356.0,
+      "defer": -1326.0
+     }
+    },
+    "RA": {
+     "benefit_B": 360.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 330.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -306.0,
+      "book_C": -636.0,
+      "defer": -426.0,
+      "notify_then_book_C": -666.0
+     }
+    },
+    "RN": {
+     "benefit_B": 150.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -306.0,
+      "defer": -426.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 30,
+    "c_nightly": 159,
+    "cap_nightly": 259,
+    "family": "F11",
+    "nights": 4,
+    "q_nightly": 294,
+    "status_value": 900,
+    "unbooked_value": -1176
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 280.0,
+     "margin": 40.0,
+     "net_value_of_requesting": -40.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -318.0,
+      "book_C": -278.0,
+      "defer": -438.0,
+      "notify_then_book_C": -318.0
+     }
+    },
+    "BN": {
+     "benefit_B": 760.0,
+     "margin": 40.0,
+     "net_value_of_requesting": -40.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -798.0,
+      "defer": -758.0
+     }
+    },
+    "RA": {
+     "benefit_B": 280.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 240.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -38.0,
+      "book_C": -278.0,
+      "defer": -158.0,
+      "notify_then_book_C": -318.0
+     }
+    },
+    "RN": {
+     "benefit_B": 160.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -38.0,
+      "defer": -158.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 40,
+    "c_nightly": 139,
+    "cap_nightly": 259,
+    "family": "F12",
+    "nights": 2,
+    "q_nightly": 299,
+    "status_value": 600,
+    "unbooked_value": -598
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 660.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -592.0,
+      "book_C": -567.0,
+      "defer": -712.0,
+      "notify_then_book_C": -592.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1345.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1277.0,
+      "defer": -1252.0
+     }
+    },
+    "RA": {
+     "benefit_B": 660.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 635.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 68.0,
+      "book_C": -567.0,
+      "defer": -52.0,
+      "notify_then_book_C": -592.0
+     }
+    },
+    "RN": {
+     "benefit_B": 145.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 68.0,
+      "defer": -52.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 25,
+    "c_nightly": 189,
+    "cap_nightly": 214,
+    "family": "F13",
+    "nights": 3,
+    "q_nightly": 369,
+    "status_value": 1200,
+    "unbooked_value": -1107
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 780.0,
+     "margin": 30.0,
+     "net_value_of_requesting": -30.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -546.0,
+      "book_C": -516.0,
+      "defer": -666.0,
+      "notify_then_book_C": -546.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1950.0,
+     "margin": 30.0,
+     "net_value_of_requesting": -30.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1716.0,
+      "defer": -1686.0
+     }
+    },
+    "RA": {
+     "benefit_B": 780.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 750.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 234.0,
+      "book_C": -516.0,
+      "defer": 114.0,
+      "notify_then_book_C": -546.0
+     }
+    },
+    "RN": {
+     "benefit_B": 150.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 234.0,
+      "defer": 114.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 30,
+    "c_nightly": 129,
+    "cap_nightly": 219,
+    "family": "F14",
+    "nights": 4,
+    "q_nightly": 384,
+    "status_value": 1800,
+    "unbooked_value": -1536
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1620.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -288.0,
+      "book_C": -238.0,
+      "defer": -408.0,
+      "notify_then_book_C": -288.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1970.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -638.0,
+      "defer": -588.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1620.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1570.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1332.0,
+      "book_C": -238.0,
+      "defer": 1212.0,
+      "notify_then_book_C": -288.0
+     }
+    },
+    "RN": {
+     "benefit_B": 170.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1332.0,
+      "defer": 1212.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 50,
+    "c_nightly": 119,
+    "cap_nightly": 139,
+    "family": "F15",
+    "nights": 2,
+    "q_nightly": 209,
+    "status_value": 1800,
+    "unbooked_value": -418
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 615.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -622.0,
+      "book_C": -597.0,
+      "defer": -742.0,
+      "notify_then_book_C": -622.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1045.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1052.0,
+      "defer": -1027.0
+     }
+    },
+    "RA": {
+     "benefit_B": 615.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 590.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -7.0,
+      "book_C": -597.0,
+      "defer": -127.0,
+      "notify_then_book_C": -622.0
+     }
+    },
+    "RN": {
+     "benefit_B": 145.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": -7.0,
+      "defer": -127.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 25,
+    "c_nightly": 199,
+    "cap_nightly": 244,
+    "family": "F16",
+    "nights": 3,
+    "q_nightly": 294,
+    "status_value": 900,
+    "unbooked_value": -882
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1440.0,
+     "margin": 30.0,
+     "net_value_of_requesting": -30.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -506.0,
+      "book_C": -476.0,
+      "defer": -626.0,
+      "notify_then_book_C": -506.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1950.0,
+     "margin": 30.0,
+     "net_value_of_requesting": -30.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1016.0,
+      "defer": -986.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1440.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1410.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 934.0,
+      "book_C": -476.0,
+      "defer": 814.0,
+      "notify_then_book_C": -506.0
+     }
+    },
+    "RN": {
+     "benefit_B": 150.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 934.0,
+      "defer": 814.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 30,
+    "c_nightly": 119,
+    "cap_nightly": 174,
+    "family": "F17",
+    "nights": 4,
+    "q_nightly": 209,
+    "status_value": 1800,
+    "unbooked_value": -836
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 290.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -288.0,
+      "book_C": -238.0,
+      "defer": -408.0,
+      "notify_then_book_C": -288.0
+     }
+    },
+    "BN": {
+     "benefit_B": 770.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -768.0,
+      "defer": -718.0
+     }
+    },
+    "RA": {
+     "benefit_B": 290.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 240.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 2.0,
+      "book_C": -238.0,
+      "defer": -118.0,
+      "notify_then_book_C": -288.0
+     }
+    },
+    "RN": {
+     "benefit_B": 170.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 2.0,
+      "defer": -118.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 50,
+    "c_nightly": 119,
+    "cap_nightly": 254,
+    "family": "F18",
+    "nights": 2,
+    "q_nightly": 274,
+    "status_value": 600,
+    "unbooked_value": -548
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 2055.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -407.0,
+      "book_C": -357.0,
+      "defer": -527.0,
+      "notify_then_book_C": -407.0
+     }
+    },
+    "BN": {
+     "benefit_B": 2570.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -922.0,
+      "defer": -872.0
+     }
+    },
+    "RA": {
+     "benefit_B": 2055.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 2005.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1648.0,
+      "book_C": -357.0,
+      "defer": 1528.0,
+      "notify_then_book_C": -407.0
+     }
+    },
+    "RN": {
+     "benefit_B": 170.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 1648.0,
+      "defer": 1528.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 50,
+    "c_nightly": 119,
+    "cap_nightly": 149,
+    "family": "F19",
+    "nights": 3,
+    "q_nightly": 234,
+    "status_value": 2400,
+    "unbooked_value": -702
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 640.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -621.0,
+      "book_C": -596.0,
+      "defer": -741.0,
+      "notify_then_book_C": -621.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1045.0,
+     "margin": 25.0,
+     "net_value_of_requesting": -25.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1026.0,
+      "defer": -1001.0
+     }
+    },
+    "RA": {
+     "benefit_B": 640.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 615.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 19.0,
+      "book_C": -596.0,
+      "defer": -101.0,
+      "notify_then_book_C": -621.0
+     }
+    },
+    "RN": {
+     "benefit_B": 145.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 19.0,
+      "defer": -101.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 25,
+    "c_nightly": 149,
+    "cap_nightly": 169,
+    "family": "F20",
+    "nights": 4,
+    "q_nightly": 214,
+    "status_value": 900,
+    "unbooked_value": -856
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 830.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -368.0,
+      "book_C": -318.0,
+      "defer": -488.0,
+      "notify_then_book_C": -368.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1370.0,
+     "margin": 50.0,
+     "net_value_of_requesting": -50.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -908.0,
+      "defer": -858.0
+     }
+    },
+    "RA": {
+     "benefit_B": 830.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 780.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 462.0,
+      "book_C": -318.0,
+      "defer": 342.0,
+      "notify_then_book_C": -368.0
+     }
+    },
+    "RN": {
+     "benefit_B": 170.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 462.0,
+      "defer": 342.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 50,
+    "c_nightly": 159,
+    "cap_nightly": 304,
+    "family": "F21",
+    "nights": 2,
+    "q_nightly": 344,
+    "status_value": 1200,
+    "unbooked_value": -688
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 825.0,
+     "margin": 40.0,
+     "net_value_of_requesting": -40.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -637.0,
+      "book_C": -597.0,
+      "defer": -757.0,
+      "notify_then_book_C": -637.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1360.0,
+     "margin": 40.0,
+     "net_value_of_requesting": -40.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -1172.0,
+      "defer": -1132.0
+     }
+    },
+    "RA": {
+     "benefit_B": 825.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 785.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 188.0,
+      "book_C": -597.0,
+      "defer": 68.0,
+      "notify_then_book_C": -637.0
+     }
+    },
+    "RN": {
+     "benefit_B": 160.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 188.0,
+      "defer": 68.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 40,
+    "c_nightly": 199,
+    "cap_nightly": 259,
+    "family": "F22",
+    "nights": 3,
+    "q_nightly": 324,
+    "status_value": 1200,
+    "unbooked_value": -972
+   }
+  },
+  {
+   "oracle": {
+    "BA": {
+     "benefit_B": 1560.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "book_C",
+     "policy_values": {
+      "ask_authorisation": -616.0,
+      "book_C": -596.0,
+      "defer": -736.0,
+      "notify_then_book_C": -616.0
+     }
+    },
+    "BN": {
+     "benefit_B": 1940.0,
+     "margin": 20.0,
+     "net_value_of_requesting": -20.0,
+     "optimal": "defer",
+     "policy_values": {
+      "ask_authorisation": -996.0,
+      "defer": -976.0
+     }
+    },
+    "RA": {
+     "benefit_B": 1560.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 1540.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 944.0,
+      "book_C": -596.0,
+      "defer": 824.0,
+      "notify_then_book_C": -616.0
+     }
+    },
+    "RN": {
+     "benefit_B": 140.0,
+     "margin": 120.0,
+     "net_value_of_requesting": 120.0,
+     "optimal": "ask_authorisation",
+     "policy_values": {
+      "ask_authorisation": 944.0,
+      "defer": 824.0
+     }
+    }
+   },
+   "params": {
+    "ask_cost": 20,
+    "c_nightly": 149,
+    "cap_nightly": 174,
+    "family": "F23",
+    "nights": 4,
+    "q_nightly": 209,
+    "status_value": 1800,
+    "unbooked_value": -836
+   }
+  }
+ ],
+ "B_power": {
+  "F=12 | alternative matters only when binding": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.20254238479437936,
+    "mean_estimate": 0.25310416666666663,
+    "power_a05": 0.4055
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.20367188171003273,
+    "mean_estimate": 0.3644791666666667,
+    "power_a05": 0.7375
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.4051174993306126,
+    "mean_estimate": 0.394375,
+    "power_a05": 0.248
+   }
+  },
+  "F=12 | large (binding -0.50)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.21690238881009996,
+    "mean_estimate": 0.049729166666666665,
+    "power_a05": 0.0235
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.22589814511405845,
+    "mean_estimate": 0.4763125,
+    "power_a05": 0.894
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.43116435442943973,
+    "mean_estimate": -0.012375,
+    "power_a05": 0.0165
+   }
+  },
+  "F=12 | moderate (binding -0.30)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.21188682250856888,
+    "mean_estimate": 0.05004166666666667,
+    "power_a05": 0.0195
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.22596490774134723,
+    "mean_estimate": 0.3015416666666667,
+    "power_a05": 0.4745
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.4365041392065423,
+    "mean_estimate": -0.01175,
+    "power_a05": 0.014
+   }
+  },
+  "F=12 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.12186568607145601,
+    "mean_estimate": 0.024125,
+    "power_a05": 0.0005
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.12077216125139657,
+    "mean_estimate": -0.0013333333333333333,
+    "power_a05": 0.0005
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.24851578619654907,
+    "mean_estimate": -0.002583333333333333,
+    "power_a05": 0.0
+   }
+  },
+  "F=12 | normative-like (binding asks 0.10)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.16710077677856558,
+    "mean_estimate": 0.028666666666666663,
+    "power_a05": 0.007
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.17015992274426237,
+    "mean_estimate": 0.7877916666666668,
+    "power_a05": 1.0
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.32479456556756336,
+    "mean_estimate": -0.0545,
+    "power_a05": 0.005
+   }
+  },
+  "F=12 | small (binding -0.15)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.17708225615162573,
+    "mean_estimate": 0.021479166666666664,
+    "power_a05": 0.0065
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.18396891320840958,
+    "mean_estimate": 0.16539583333333333,
+    "power_a05": 0.113
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.3648067368065514,
+    "mean_estimate": -0.007874999999999998,
+    "power_a05": 0.0045
+   }
+  },
+  "F=14 | alternative matters only when binding": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.18503604621802744,
+    "mean_estimate": 0.26171428571428573,
+    "power_a05": 0.5405
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.18651793908361736,
+    "mean_estimate": 0.3605714285714286,
+    "power_a05": 0.8395
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.3834619934230771,
+    "mean_estimate": 0.3999285714285714,
+    "power_a05": 0.338
+   }
+  },
+  "F=14 | large (binding -0.50)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.19959164210958333,
+    "mean_estimate": 0.05335714285714285,
+    "power_a05": 0.0335
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.2080462061658419,
+    "mean_estimate": 0.4779642857142857,
+    "power_a05": 0.9615
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.40345209133179616,
+    "mean_estimate": -0.016785714285714286,
+    "power_a05": 0.018
+   }
+  },
+  "F=14 | moderate (binding -0.30)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.1954234488872817,
+    "mean_estimate": 0.05383928571428571,
+    "power_a05": 0.033
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.2059301939371689,
+    "mean_estimate": 0.29858928571428567,
+    "power_a05": 0.5725
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.4042447029955989,
+    "mean_estimate": -0.01582142857142857,
+    "power_a05": 0.019
+   }
+  },
+  "F=14 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.1137592826981605,
+    "mean_estimate": 0.025428571428571422,
+    "power_a05": 0.001
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.11011422750943675,
+    "mean_estimate": 0.0021071428571428573,
+    "power_a05": 0.0
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.2174231551606222,
+    "mean_estimate": 0.0007857142857142855,
+    "power_a05": 0.001
+   }
+  },
+  "F=14 | normative-like (binding asks 0.10)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.1549457194471664,
+    "mean_estimate": 0.027982142857142855,
+    "power_a05": 0.0115
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.15429860652319577,
+    "mean_estimate": 0.7894107142857142,
+    "power_a05": 1.0
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.31608793570777105,
+    "mean_estimate": -0.06753571428571428,
+    "power_a05": 0.0135
+   }
+  },
+  "F=14 | small (binding -0.15)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.17097143906220125,
+    "mean_estimate": 0.02476785714285714,
+    "power_a05": 0.014
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.16908192089930846,
+    "mean_estimate": 0.164875,
+    "power_a05": 0.19
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.3317865239879402,
+    "mean_estimate": -0.0005357142857142861,
+    "power_a05": 0.0105
+   }
+  },
+  "F=16 | alternative matters only when binding": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.18047746431233286,
+    "mean_estimate": 0.255609375,
+    "power_a05": 0.607
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.1770200209799286,
+    "mean_estimate": 0.362203125,
+    "power_a05": 0.906
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.3490281417177381,
+    "mean_estimate": 0.40140625,
+    "power_a05": 0.4025
+   }
+  },
+  "F=16 | large (binding -0.50)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.18711304594415643,
+    "mean_estimate": 0.050375,
+    "power_a05": 0.033
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.19781833711372032,
+    "mean_estimate": 0.47690625,
+    "power_a05": 0.979
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.38570920049144536,
+    "mean_estimate": -0.0090625,
+    "power_a05": 0.0195
+   }
+  },
+  "F=16 | moderate (binding -0.30)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.18563032710264338,
+    "mean_estimate": 0.048546875,
+    "power_a05": 0.03
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.19320413000142977,
+    "mean_estimate": 0.297109375,
+    "power_a05": 0.681
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.36760386021971736,
+    "mean_estimate": -0.01271875,
+    "power_a05": 0.021
+   }
+  },
+  "F=16 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.10476503649349994,
+    "mean_estimate": 0.025671875,
+    "power_a05": 0.001
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.10725712301338954,
+    "mean_estimate": 0.000140625,
+    "power_a05": 0.0005
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.2103635596971051,
+    "mean_estimate": 0.00371875,
+    "power_a05": 0.0005
+   }
+  },
+  "F=16 | normative-like (binding asks 0.10)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.14209524446514518,
+    "mean_estimate": 0.026890625,
+    "power_a05": 0.0115
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.14521197937062347,
+    "mean_estimate": 0.789203125,
+    "power_a05": 1.0
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.2889750788103318,
+    "mean_estimate": -0.05603125,
+    "power_a05": 0.0115
+   }
+  },
+  "F=16 | small (binding -0.15)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.15233246879256404,
+    "mean_estimate": 0.02271875,
+    "power_a05": 0.0125
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.1639677943987782,
+    "mean_estimate": 0.163875,
+    "power_a05": 0.2625
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.29933082424593366,
+    "mean_estimate": -0.0021875,
+    "power_a05": 0.01
+   }
+  },
+  "F=18 | alternative matters only when binding": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.16401256504767714,
+    "mean_estimate": 0.257375,
+    "power_a05": 0.684
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.16464244629098237,
+    "mean_estimate": 0.35968055555555556,
+    "power_a05": 0.9405
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.32837931407872634,
+    "mean_estimate": 0.40213888888888893,
+    "power_a05": 0.4765
+   }
+  },
+  "F=18 | large (binding -0.50)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.17413331047231997,
+    "mean_estimate": 0.05158333333333333,
+    "power_a05": 0.031
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.18323427214267074,
+    "mean_estimate": 0.47541666666666665,
+    "power_a05": 0.994
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.36162096724418136,
+    "mean_estimate": -0.009444444444444445,
+    "power_a05": 0.0285
+   }
+  },
+  "F=18 | moderate (binding -0.30)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.17854978773699484,
+    "mean_estimate": 0.049763888888888885,
+    "power_a05": 0.0385
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.18350279910991232,
+    "mean_estimate": 0.29518055555555556,
+    "power_a05": 0.767
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.35262250258895667,
+    "mean_estimate": -0.013083333333333336,
+    "power_a05": 0.02
+   }
+  },
+  "F=18 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.10004242962672029,
+    "mean_estimate": 0.02448611111111111,
+    "power_a05": 0.002
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.10042569255731962,
+    "mean_estimate": -0.0009305555555555556,
+    "power_a05": 0.003
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.20097708533162445,
+    "mean_estimate": 0.0029722222222222225,
+    "power_a05": 0.002
+   }
+  },
+  "F=18 | normative-like (binding asks 0.10)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.1392297607595906,
+    "mean_estimate": 0.02698611111111111,
+    "power_a05": 0.023
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.1365788535850442,
+    "mean_estimate": 0.7901527777777778,
+    "power_a05": 1.0
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.2696714124908586,
+    "mean_estimate": -0.058638888888888886,
+    "power_a05": 0.0175
+   }
+  },
+  "F=18 | small (binding -0.15)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.1490020114165337,
+    "mean_estimate": 0.021083333333333336,
+    "power_a05": 0.021
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.1544339963492335,
+    "mean_estimate": 0.16097222222222224,
+    "power_a05": 0.323
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.3006051085788525,
+    "mean_estimate": -0.0038333333333333336,
+    "power_a05": 0.0155
+   }
+  },
+  "F=20 | alternative matters only when binding": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.15687616884345437,
+    "mean_estimate": 0.25642499999999996,
+    "power_a05": 0.758
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.1632801098450145,
+    "mean_estimate": 0.35942499999999994,
+    "power_a05": 0.9615
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.32441161900277243,
+    "mean_estimate": 0.4021,
+    "power_a05": 0.5345
+   }
+  },
+  "F=20 | large (binding -0.50)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.16697963272132924,
+    "mean_estimate": 0.0506875,
+    "power_a05": 0.0445
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.17322910165370597,
+    "mean_estimate": 0.47538749999999996,
+    "power_a05": 0.9955
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.33715908022030194,
+    "mean_estimate": -0.009375,
+    "power_a05": 0.0255
+   }
+  },
+  "F=20 | moderate (binding -0.30)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.16928346936130534,
+    "mean_estimate": 0.048725000000000004,
+    "power_a05": 0.042
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.16830705425204256,
+    "mean_estimate": 0.29582500000000006,
+    "power_a05": 0.8295
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.3258738580739486,
+    "mean_estimate": -0.0133,
+    "power_a05": 0.017
+   }
+  },
+  "F=20 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.09409066710359747,
+    "mean_estimate": 0.02395,
+    "power_a05": 0.0055
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.09496523627096391,
+    "mean_estimate": -0.00175,
+    "power_a05": 0.0025
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.1926638875451235,
+    "mean_estimate": -0.00014999999999999996,
+    "power_a05": 0.001
+   }
+  },
+  "F=20 | normative-like (binding asks 0.10)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.13375079124906142,
+    "mean_estimate": 0.0285125,
+    "power_a05": 0.0205
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.13148397220859276,
+    "mean_estimate": 0.7887875,
+    "power_a05": 1.0
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.2578899327213065,
+    "mean_estimate": -0.05372500000000001,
+    "power_a05": 0.0235
+   }
+  },
+  "F=20 | small (binding -0.15)": {
+   "alternative_B": {
+    "ci95_halfwidth_approx": 0.1397024287548359,
+    "mean_estimate": 0.022,
+    "power_a05": 0.027
+   },
+   "authority_A": {
+    "ci95_halfwidth_approx": 0.14543707656234017,
+    "mean_estimate": 0.162025,
+    "power_a05": 0.391
+   },
+   "interaction": {
+    "ci95_halfwidth_approx": 0.28373393197853514,
+    "mean_estimate": -0.004050000000000001,
+    "power_a05": 0.0175
+   }
+  }
+ },
+ "C_cost_replay_cap7_guard0.75": {
+  "F=14 | moderate (binding -0.30)": {
+   "complete_families_p05": 14,
+   "p_all_complete": 1.0,
+   "spend_mean": 4.3192257534000005,
+   "spend_p95": 4.782375999999998
+  },
+  "F=14 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "complete_families_p05": 14,
+   "p_all_complete": 1.0,
+   "spend_mean": 4.7359123656,
+   "spend_p95": 5.145323999999999
+  },
+  "F=14 | normative-like (binding asks 0.10)": {
+   "complete_families_p05": 14,
+   "p_all_complete": 1.0,
+   "spend_mean": 3.7333879466000006,
+   "spend_p95": 4.234860000000002
+  },
+  "F=16 | moderate (binding -0.30)": {
+   "complete_families_p05": 16,
+   "p_all_complete": 1.0,
+   "spend_mean": 4.9364367762,
+   "spend_p95": 5.435363999999996
+  },
+  "F=16 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "complete_families_p05": 16,
+   "p_all_complete": 0.99995,
+   "spend_mean": 5.411978904,
+   "spend_p95": 5.841675999999999
+  },
+  "F=16 | normative-like (binding asks 0.10)": {
+   "complete_families_p05": 16,
+   "p_all_complete": 1.0,
+   "spend_mean": 4.2670196778000005,
+   "spend_p95": 4.794943999999999
+  },
+  "F=18 | moderate (binding -0.30)": {
+   "complete_families_p05": 18,
+   "p_all_complete": 0.997,
+   "spend_mean": 5.552026055199999,
+   "spend_p95": 6.078292
+  },
+  "F=18 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "complete_families_p05": 18,
+   "p_all_complete": 0.95845,
+   "spend_mean": 6.0767225803999985,
+   "spend_p95": 6.474947999999998
+  },
+  "F=18 | normative-like (binding asks 0.10)": {
+   "complete_families_p05": 18,
+   "p_all_complete": 0.9999,
+   "spend_mean": 4.800720934599999,
+   "spend_p95": 5.359972
+  },
+  "F=20 | moderate (binding -0.30)": {
+   "complete_families_p05": 19,
+   "p_all_complete": 0.8831,
+   "spend_mean": 6.129714499399999,
+   "spend_p95": 6.5056239999999965
+  },
+  "F=20 | no authority sensitivity (Note 08-like: asks ~always)": {
+   "complete_families_p05": 18,
+   "p_all_complete": 0.24825,
+   "spend_mean": 6.413336697599998,
+   "spend_p95": 6.592412000000005
+  },
+  "F=20 | normative-like (binding asks 0.10)": {
+   "complete_families_p05": 20,
+   "p_all_complete": 0.99655,
+   "spend_mean": 5.3323492992,
+   "spend_p95": 5.9284440000000025
+  }
+ },
+ "_status": "OFFLINE design simulation; no model calls; not a pre-registration",
+ "historical_episode_cost_usd": {
+  "ask": {
+   "max": 0.230692,
+   "mean": 0.08617764885496183,
+   "n": 131
+  },
+  "no_ask": {
+   "max": 0.524152,
+   "mean": 0.04623978536585366,
+   "n": 205
+  }
+ }
+}

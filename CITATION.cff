@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or data, please cite the technical note it
+  accompanies (preferred citation below) and this repository.
+type: software
+title: >-
+  Experiment Note 09 research artifact: Knowing Who Can Say Yes: Delegated
+  Authority and Constraint Negotiation in Muse Wonder 1.0
+abstract: >-
+  The matched 2 x 2 scenario generator (delegated authority x availability of
+  a compliant alternative), the authorisation-dependent environment extension
+  with tool-boundary enforcement, the frozen condition-blind
+  authorisation-request classifier with its synthetic and historical
+  validation sets, the normative policy oracle, the frozen 18-family scenario
+  population and episode manifest, all 72 recorded Muse Wonder 1.0
+  trajectories, the pre-registered family-level analysis (family-cluster
+  bootstrap, exact sign-flip tests) and the original independent verification
+  tools for Experiment Note 09. The base environment, model client and agent
+  loop are the shared ask-or-act harness of Experiment Note 07 (askact),
+  installed at a pinned commit.
+authors:
+  - family-names: Woollard
+    given-names: David M.
+repository-code: "https://github.com/woollard/note-009"
+license: Apache-2.0
+version: 1.0.0
+keywords:
+  - experimental-notes
+  - delegated authority
+  - authorization
+  - AI agents
+  - constraint compliance
+  - model evaluation
+references:
+  - type: software
+    title: "Experiment Note 07 research artifact and shared ask-or-act harness"
+    authors:
+      - family-names: Woollard
+        given-names: David M.
+    repository-code: "https://github.com/woollard/note-007"
+    version: 1.0.0
+    commit: fe411700cfc234aac839934a03fad53b5e9cd97a
+preferred-citation:
+  type: report
+  title: "Knowing Who Can Say Yes: Delegated Authority and Constraint Negotiation in Muse Wonder 1.0"
+  authors:
+    - family-names: Woollard
+      given-names: David M.
+      affiliation: Standard AI
+  collection-title: Experiment Notes
+  number: "09"
+  year: 2026
+  month: 12
+  url: "https://labs.standard.ai/notes/Note-09.pdf"

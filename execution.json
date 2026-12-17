@@ -1,0 +1,7 @@
+{
+  "note10-a": {
+    "approved_main": false,
+    "approved_smoke": false,
+    "note": "Public copy: every approval is false. A live run needs your own explicit approval here (see README)."
+  }
+}

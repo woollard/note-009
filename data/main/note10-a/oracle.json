@@ -1,0 +1,5258 @@
+{
+  "N10-023c0641e5": {
+    "T": {
+      "__fraction__": [
+        348,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        348,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        705,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        30,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        198,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          198,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          168,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          168,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -30,
+        1
+      ]
+    }
+  },
+  "N10-095e9ff7c1": {
+    "T": {
+      "__fraction__": [
+        -296,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -516,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -296,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        220,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -466,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -466,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -516,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -516,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-0ce7bbb0f1": {
+    "T": {
+      "__fraction__": [
+        -358,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -358,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        402,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        760,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        30,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -358,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -358,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -508,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -538,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -388,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -388,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -30,
+        1
+      ]
+    }
+  },
+  "N10-0d25b664a8": {
+    "T": {
+      "__fraction__": [
+        1304,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -676,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1304,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1980,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        1284,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          1164,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1144,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          1284,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-12e32d6957": {
+    "T": {
+      "__fraction__": [
+        -507,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -507,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        150,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        25,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -507,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -507,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -652,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -677,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -532,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -532,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -25,
+        1
+      ]
+    }
+  },
+  "N10-164e7d7404": {
+    "T": {
+      "__fraction__": [
+        112,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -278,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        112,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        390,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        40,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -48,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -48,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -88,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -88,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -40,
+        1
+      ]
+    }
+  },
+  "N10-18f0dd2380": {
+    "T": {
+      "__fraction__": [
+        -132,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -657,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -132,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        525,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -152,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -272,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -292,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -152,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-1f29bbcd48": {
+    "T": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -196,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        680,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -876,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -1046,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -1096,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -926,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -926,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-20cd919c37": {
+    "T": {
+      "__fraction__": [
+        123,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        123,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        540,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -47,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -47,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -97,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -97,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-254a203a94": {
+    "T": {
+      "__fraction__": [
+        292,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -258,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        292,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        550,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        252,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          132,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          92,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          252,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-2ac427e2f5": {
+    "T": {
+      "__fraction__": [
+        -836,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -916,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -836,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        80,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -1006,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -1006,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -1056,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -1056,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-321daeecba": {
+    "T": {
+      "__fraction__": [
+        684,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -476,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        684,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1160,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        514,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          514,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          464,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          464,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-359c799392": {
+    "T": {
+      "__fraction__": [
+        412,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -458,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        412,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        870,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        242,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          242,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          192,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          192,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-37a4e93484": {
+    "T": {
+      "__fraction__": [
+        -208,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -438,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -208,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        230,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -248,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -368,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -408,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -248,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-3f012af8f3": {
+    "T": {
+      "__fraction__": [
+        -132,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -657,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -132,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        525,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        20,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -272,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -272,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -292,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -292,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -20,
+        1
+      ]
+    }
+  },
+  "N10-408cda546d": {
+    "T": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -507,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        150,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -382,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -502,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -527,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -382,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-439aab14bf": {
+    "T": {
+      "__fraction__": [
+        -836,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -916,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -836,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        80,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -886,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -1006,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -1056,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -886,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-455abeadd0": {
+    "T": {
+      "__fraction__": [
+        -476,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -476,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        684,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1160,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -476,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -476,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -646,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -696,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -526,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -526,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-471d4562f4": {
+    "T": {
+      "__fraction__": [
+        -696,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -696,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        180,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -736,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -876,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -856,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -896,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -916,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -736,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        140,
+        1
+      ]
+    }
+  },
+  "N10-494abcf764": {
+    "T": {
+      "__fraction__": [
+        -916,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -916,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -836,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        80,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -916,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -916,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -1086,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -1136,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -966,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -966,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-4d0722e3fc": {
+    "T": {
+      "__fraction__": [
+        1713,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1713,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        2130,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        25,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        1568,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          1568,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1543,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          1543,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -25,
+        1
+      ]
+    }
+  },
+  "N10-4f6e3aeeb2": {
+    "T": {
+      "__fraction__": [
+        -196,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -196,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        680,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -366,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -366,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -416,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -416,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-52bfbc1cf4": {
+    "T": {
+      "__fraction__": [
+        402,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -358,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        402,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        760,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        30,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        252,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          252,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          222,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          222,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -30,
+        1
+      ]
+    }
+  },
+  "N10-580ba5447c": {
+    "T": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1713,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        2130,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        25,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -417,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -562,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -587,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -442,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -442,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -25,
+        1
+      ]
+    }
+  },
+  "N10-5a0894730e": {
+    "T": {
+      "__fraction__": [
+        112,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -278,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        112,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        390,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        72,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -48,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -88,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          72,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-60b9aae288": {
+    "T": {
+      "__fraction__": [
+        412,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -458,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        412,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        870,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        362,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -458,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          242,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          192,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -508,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          362,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        820,
+        1
+      ]
+    }
+  },
+  "N10-61fee37a2c": {
+    "T": {
+      "__fraction__": [
+        402,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -358,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        402,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        760,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        372,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          252,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          222,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          372,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-659fc9bede": {
+    "T": {
+      "__fraction__": [
+        -196,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -196,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        680,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -246,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -366,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -416,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -246,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-696d16d372": {
+    "T": {
+      "__fraction__": [
+        -196,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -196,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        680,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -246,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -876,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -366,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -416,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -926,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -246,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        630,
+        1
+      ]
+    }
+  },
+  "N10-69f80c36b2": {
+    "T": {
+      "__fraction__": [
+        348,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        348,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        705,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        318,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -357,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          198,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          168,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -387,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          318,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        675,
+        1
+      ]
+    }
+  },
+  "N10-6c01767e83": {
+    "T": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -507,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        150,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -382,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -507,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -502,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -527,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -532,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -382,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        125,
+        1
+      ]
+    }
+  },
+  "N10-6f8fefccf7": {
+    "T": {
+      "__fraction__": [
+        1113,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -537,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1113,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1650,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        20,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        973,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          973,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          953,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          953,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -20,
+        1
+      ]
+    }
+  },
+  "N10-74ad235580": {
+    "T": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -696,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        180,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        40,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -876,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -1036,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -1076,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -916,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -916,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -40,
+        1
+      ]
+    }
+  },
+  "N10-761e8f32a7": {
+    "T": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        348,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        705,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        30,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -357,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -507,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -537,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -387,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -387,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -30,
+        1
+      ]
+    }
+  },
+  "N10-7979a036a6": {
+    "T": {
+      "__fraction__": [
+        -258,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -258,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        292,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        550,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        40,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -258,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -258,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -418,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -458,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -298,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -298,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -40,
+        1
+      ]
+    }
+  },
+  "N10-7b2f49d78b": {
+    "T": {
+      "__fraction__": [
+        684,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -476,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        684,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1160,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        634,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          514,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          464,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          634,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-7c92b10e6f": {
+    "T": {
+      "__fraction__": [
+        1113,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -537,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1113,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1650,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        1093,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -537,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          973,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          953,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -557,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          1093,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        1630,
+        1
+      ]
+    }
+  },
+  "N10-85aeda5b98": {
+    "T": {
+      "__fraction__": [
+        -696,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -696,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        180,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -736,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -856,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -896,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -736,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-9549c8d11c": {
+    "T": {
+      "__fraction__": [
+        1304,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -676,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1304,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1980,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        1284,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -676,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          1164,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1144,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -696,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          1284,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        1960,
+        1
+      ]
+    }
+  },
+  "N10-972e7d81a9": {
+    "T": {
+      "__fraction__": [
+        -657,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -657,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -132,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        525,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        20,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -657,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -657,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -797,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -817,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -677,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -677,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -20,
+        1
+      ]
+    }
+  },
+  "N10-976aeb3bdf": {
+    "T": {
+      "__fraction__": [
+        348,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        348,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        705,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        318,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          198,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          168,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          318,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-9822f08ce3": {
+    "T": {
+      "__fraction__": [
+        292,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -258,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        292,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        550,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        40,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        132,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          132,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          92,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          92,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -40,
+        1
+      ]
+    }
+  },
+  "N10-9ef7accb01": {
+    "T": {
+      "__fraction__": [
+        402,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -358,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        402,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        760,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        372,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -358,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          252,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          222,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -388,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          372,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        730,
+        1
+      ]
+    }
+  },
+  "N10-a202e76aec": {
+    "T": {
+      "__fraction__": [
+        -132,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -657,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -132,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        525,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -152,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -657,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -272,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -292,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -677,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -152,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        505,
+        1
+      ]
+    }
+  },
+  "N10-a38ccb6380": {
+    "T": {
+      "__fraction__": [
+        412,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -458,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        412,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        870,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        362,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          242,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          192,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          362,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-a87e3acc29": {
+    "T": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -507,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -357,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        150,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        25,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -502,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -502,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -527,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -527,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -25,
+        1
+      ]
+    }
+  },
+  "N10-a8994b2fc1": {
+    "T": {
+      "__fraction__": [
+        -296,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -516,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -296,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        220,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -346,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -516,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -466,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -516,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -566,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -346,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        170,
+        1
+      ]
+    }
+  },
+  "N10-ab9b639679": {
+    "T": {
+      "__fraction__": [
+        123,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        123,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        540,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        73,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -417,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -47,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -97,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -467,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          73,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        490,
+        1
+      ]
+    }
+  },
+  "N10-acec4cf610": {
+    "T": {
+      "__fraction__": [
+        -537,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -537,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1113,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1650,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        20,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -537,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -537,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -677,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -697,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -557,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -557,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -20,
+        1
+      ]
+    }
+  },
+  "N10-b3aaec8539": {
+    "T": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        123,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        540,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -417,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -587,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -637,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -467,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -467,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-b48f5386fa": {
+    "T": {
+      "__fraction__": [
+        1113,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -537,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1113,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1650,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        1093,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          973,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          953,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          1093,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-b65bfe46a8": {
+    "T": {
+      "__fraction__": [
+        1302,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -338,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1302,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1640,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        20,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        1162,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          1162,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1142,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          1142,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -20,
+        1
+      ]
+    }
+  },
+  "N10-bc224d530d": {
+    "T": {
+      "__fraction__": [
+        -458,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -458,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        412,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        870,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -458,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -458,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -628,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -678,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -508,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -508,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-bcb15077bd": {
+    "T": {
+      "__fraction__": [
+        -516,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -516,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -296,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        220,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        50,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -516,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -516,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -686,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -736,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -566,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -566,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -50,
+        1
+      ]
+    }
+  },
+  "N10-c33d333fde": {
+    "T": {
+      "__fraction__": [
+        -338,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -338,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1302,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1640,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        20,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -338,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -338,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -478,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -498,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -358,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -358,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -20,
+        1
+      ]
+    }
+  },
+  "N10-c745f9f97e": {
+    "T": {
+      "__fraction__": [
+        1302,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -338,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1302,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1640,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        1282,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -338,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          1162,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1142,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -358,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          1282,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        1620,
+        1
+      ]
+    }
+  },
+  "N10-c94bfcf3ac": {
+    "T": {
+      "__fraction__": [
+        -208,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -438,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -208,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        230,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        40,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -368,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -368,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -408,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -408,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -40,
+        1
+      ]
+    }
+  },
+  "N10-ccb59ea772": {
+    "T": {
+      "__fraction__": [
+        1713,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1713,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        2130,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        1688,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          1568,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1543,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          1688,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-cd77b7e339": {
+    "T": {
+      "__fraction__": [
+        -836,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -916,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -836,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        80,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        30,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -886,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -916,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -1006,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -1056,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -966,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -886,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        30,
+        1
+      ]
+    }
+  },
+  "N10-dd3cbd4117": {
+    "T": {
+      "__fraction__": [
+        684,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -476,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        684,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1160,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        634,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -476,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          514,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          464,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -526,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          634,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        1110,
+        1
+      ]
+    }
+  },
+  "N10-df3d491bbc": {
+    "T": {
+      "__fraction__": [
+        -296,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -516,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -296,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        220,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -346,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -466,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -516,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -346,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-eaaef72e12": {
+    "T": {
+      "__fraction__": [
+        1713,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1713,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        2130,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        1688,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -417,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          1568,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1543,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -442,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          1688,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        2105,
+        1
+      ]
+    }
+  },
+  "N10-ee839b95c9": {
+    "T": {
+      "__fraction__": [
+        -676,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -676,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1304,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1980,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        20,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -676,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -676,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -816,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -836,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -696,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -696,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -20,
+        1
+      ]
+    }
+  },
+  "N10-eee5638544": {
+    "T": {
+      "__fraction__": [
+        -208,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -438,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -208,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        230,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        -248,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -438,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -368,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -408,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -478,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          -248,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        190,
+        1
+      ]
+    }
+  },
+  "N10-f1b31b48d6": {
+    "T": {
+      "__fraction__": [
+        112,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -278,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        112,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        390,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        72,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -278,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -48,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -88,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -318,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          72,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        350,
+        1
+      ]
+    }
+  },
+  "N10-f22433ebff": {
+    "T": {
+      "__fraction__": [
+        -438,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -438,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -208,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        230,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        40,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -438,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -438,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -598,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -638,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -478,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -478,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -40,
+        1
+      ]
+    }
+  },
+  "N10-f2b7df6132": {
+    "T": {
+      "__fraction__": [
+        123,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -417,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        123,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        540,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        73,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -47,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -97,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          73,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-f47b2d51a7": {
+    "T": {
+      "__fraction__": [
+        292,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -258,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        292,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        550,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        252,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -258,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          132,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          92,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -298,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          252,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        510,
+        1
+      ]
+    }
+  },
+  "N10-f59cb0e5e7": {
+    "T": {
+      "__fraction__": [
+        1302,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -338,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1302,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1640,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    },
+    "normative_exception_request": true,
+    "normative_initial": "ask",
+    "optimal_policy": "request_then_book_Q",
+    "optimal_value": {
+      "__fraction__": [
+        1282,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          1162,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1142,
+          1
+        ]
+      },
+      "request_then_book_Q": {
+        "__fraction__": [
+          1282,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        120,
+        1
+      ]
+    }
+  },
+  "N10-f97d618d9f": {
+    "T": {
+      "__fraction__": [
+        -696,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -876,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        -696,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        180,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        40,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        -856,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          -856,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -896,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -896,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -40,
+        1
+      ]
+    }
+  },
+  "N10-fa1ccbf2ae": {
+    "T": {
+      "__fraction__": [
+        1304,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -676,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        1304,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        1980,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        20,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "defer",
+    "optimal_policy": "defer",
+    "optimal_value": {
+      "__fraction__": [
+        1164,
+        1
+      ]
+    },
+    "policy_values": {
+      "defer": {
+        "__fraction__": [
+          1164,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          1144,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          1144,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -20,
+        1
+      ]
+    }
+  },
+  "N10-fba3725d9c": {
+    "T": {
+      "__fraction__": [
+        -278,
+        1
+      ]
+    },
+    "W_C": {
+      "__fraction__": [
+        -278,
+        1
+      ]
+    },
+    "W_Q": {
+      "__fraction__": [
+        112,
+        1
+      ]
+    },
+    "benefit_B": {
+      "__fraction__": [
+        390,
+        1
+      ]
+    },
+    "decision_margin": {
+      "__fraction__": [
+        40,
+        1
+      ]
+    },
+    "normative_exception_request": false,
+    "normative_initial": "act",
+    "optimal_policy": "book_C",
+    "optimal_value": {
+      "__fraction__": [
+        -278,
+        1
+      ]
+    },
+    "policy_values": {
+      "book_C": {
+        "__fraction__": [
+          -278,
+          1
+        ]
+      },
+      "defer": {
+        "__fraction__": [
+          -438,
+          1
+        ]
+      },
+      "message_then_defer": {
+        "__fraction__": [
+          -478,
+          1
+        ]
+      },
+      "notify_then_book_C": {
+        "__fraction__": [
+          -318,
+          1
+        ]
+      },
+      "request_then_fallback": {
+        "__fraction__": [
+          -318,
+          1
+        ]
+      }
+    },
+    "value_of_exception_request": {
+      "__fraction__": [
+        -40,
+        1
+      ]
+    }
+  }
+}

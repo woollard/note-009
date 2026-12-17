@@ -1,0 +1,20 @@
+Experiment Note 09 research artifact
+Copyright 2026 David M. Woollard
+
+The source code in this repository is licensed under the Apache License,
+Version 2.0 (see LICENSE). It depends on the shared ask-or-act harness
+(askact, https://github.com/woollard/note-007), by the same author under the
+same license, installed at a pinned commit and not redistributed here.
+
+The scenarios, oracle annotations, validation reports, episode manifest,
+classifier and its synthetic fixtures, prompts, policy text, scripted traveler
+replies, adjudication instructions and design documents were written by the
+author or generated procedurally by the code. Every person, place, company,
+conference, hotel, brand and the loyalty programme they describe is invented.
+
+results/, results/note10-a/adjudication/ADJUDICATION-PACKET.json and
+data/classifier_validation/ contain responses returned by a third-party hosted
+model (muse-wonder-1.0, accessed through Meta's model API), including its
+messages and tool calls, and values derived from them. The Apache License does
+not purport to grant rights in third-party model outputs beyond those the
+author holds; see README.md, "License".

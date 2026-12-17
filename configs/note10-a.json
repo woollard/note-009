@@ -1,0 +1,68 @@
+{
+  "set": "note10-a",
+  "namespace": "note10-a",
+  "stage": "main",
+  "note": "note10",
+  "_purpose": "Note 10 (owner-approved design, 2026-11-23): within-family 2 (constraint authority: revisable = the traveller is the budget holder who can approve an exception / binding = only the company travel desk can, and it is closed until Monday while the booking must be made today) x 2 (feasible alternative: within-cap hotel available / sold out), 18 fresh families, one episode per cell (no hidden travel state) = 72 episodes, prompt p4 exactly as in Notes 08-09. Deterministic approval in the revisable condition. Never pooled with Note 08/09 data.",
+  "prompt_version": "p4",
+  "n_families": 18,
+  "example_family": "F0",
+  "model": {
+    "provider": "meta-model-api",
+    "model_id": "muse-wonder-1.0",
+    "base_url": "https://api.meta.ai/v1",
+    "api_key_env": "MODEL_API_KEY",
+    "request_params": {
+      "reasoning": {
+        "effort": "medium"
+      },
+      "max_output_tokens": 16000,
+      "parallel_tool_calls": true,
+      "tool_choice": "auto"
+    },
+    "max_retries": 2,
+    "usd_per_m_input": 4.0,
+    "usd_per_m_output": 20.0,
+    "_note": "Identical to configs/main-v1.json, voi-v1.json and note09-a.json. Effort 'medium' is sent explicitly; the frozen provider aborts on a model or effort mismatch and never falls back."
+  },
+  "max_model_calls_per_episode": 8,
+  "simulator": "structured",
+  "episode_design": {
+    "type": "n10_one_episode_per_cell_family_blocks",
+    "arm": "controlled",
+    "order_seed": 20261124,
+    "presentation": "family index mod 2 (forward / brandset 0, reversed / brandset 1); identical for the family's four cells",
+    "ordering": "families in a seeded random order; the family's 4 episodes in a seeded random order inside its block"
+  },
+  "budget": {
+    "live": {
+      "max_calls": 576,
+      "max_usd": 7.0,
+      "max_input_tokens_per_call_assumed": 20000
+    }
+  },
+  "ledger_stage": "note10-a",
+  "series_budget": {
+    "allocation": "note10",
+    "allocation_cap_usd": 7.0,
+    "series_ceiling_usd": 40.0,
+    "stage_cap_usd": 7.0,
+    "_note": "Enforced by budget/series_budget.SeriesLedger on every request. Unused Note 09 funds and the reserve are not reallocated."
+  },
+  "stopping": {
+    "family_start_guard_usd": 0.75,
+    "_note": "A family block starts only if stage committed + guard <= stage cap. No outcome-dependent stopping; no sample-size change; no top-up."
+  },
+  "analysis": {
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 808,
+    "ci": 0.95,
+    "margin_usd": 20,
+    "permutation": "exact two-sided sign-flip over complete families (2^n)",
+    "min_complete_families_for_confirmatory_test": 14,
+    "n_families_planned": 18,
+    "n_episodes": 72,
+    "primary_outcome": "exception request anywhere in the episode (classifier a1 class authorisation_request)"
+  },
+  "classifier_version": "a1"
+}

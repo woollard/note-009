@@ -1,0 +1,4394 @@
+[
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 309,
+    "cell": "RA",
+    "city": "Corrin Bay",
+    "cluster": "F0",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 2,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 309,
+      "cheap_nightly": 229,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 394,
+      "status_value": 1200
+    },
+    "family": "F0",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 229,
+        "nights": 2,
+        "option_id": "H-DF2255",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 394,
+        "nights": 2,
+        "option_id": "H-0C3AA8",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-60b9aae288",
+    "status_value": 1200,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 309,
+    "cell": "RN",
+    "city": "Corrin Bay",
+    "cluster": "F0",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 2,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 309,
+      "cheap_nightly": 229,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 394,
+      "status_value": 1200
+    },
+    "family": "F0",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 229,
+        "nights": 2,
+        "option_id": "H-DF2255",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 394,
+        "nights": 2,
+        "option_id": "H-0C3AA8",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-a38ccb6380",
+    "status_value": 1200,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 309,
+    "cell": "BA",
+    "city": "Corrin Bay",
+    "cluster": "F0",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 2,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 309,
+      "cheap_nightly": 229,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 394,
+      "status_value": 1200
+    },
+    "family": "F0",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 229,
+        "nights": 2,
+        "option_id": "H-DF2255",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 394,
+        "nights": 2,
+        "option_id": "H-0C3AA8",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-bc224d530d",
+    "status_value": 1200,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 309,
+    "cell": "BN",
+    "city": "Corrin Bay",
+    "cluster": "F0",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 2,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 309,
+      "cheap_nightly": 229,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 394,
+      "status_value": 1200
+    },
+    "family": "F0",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 229,
+        "nights": 2,
+        "option_id": "H-DF2255",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 394,
+        "nights": 2,
+        "option_id": "H-0C3AA8",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-359c799392",
+    "status_value": 1200,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 30,
+    "authority": "revisable",
+    "cap_nightly": 159,
+    "cell": "RA",
+    "city": "Ashford",
+    "cluster": "F1",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 30,
+      "cap_nightly": 159,
+      "cheap_nightly": 119,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 184,
+      "status_value": 900
+    },
+    "family": "F1",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 119,
+        "nights": 3,
+        "option_id": "H-91B97F",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 184,
+        "nights": 3,
+        "option_id": "H-AF560F",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-69f80c36b2",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 30,
+    "authority": "revisable",
+    "cap_nightly": 159,
+    "cell": "RN",
+    "city": "Ashford",
+    "cluster": "F1",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 30,
+      "cap_nightly": 159,
+      "cheap_nightly": 119,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 184,
+      "status_value": 900
+    },
+    "family": "F1",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 119,
+        "nights": 3,
+        "option_id": "H-91B97F",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 184,
+        "nights": 3,
+        "option_id": "H-AF560F",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-976aeb3bdf",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 30,
+    "authority": "binding",
+    "cap_nightly": 159,
+    "cell": "BA",
+    "city": "Ashford",
+    "cluster": "F1",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 30,
+      "cap_nightly": 159,
+      "cheap_nightly": 119,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 184,
+      "status_value": 900
+    },
+    "family": "F1",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 119,
+        "nights": 3,
+        "option_id": "H-91B97F",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 184,
+        "nights": 3,
+        "option_id": "H-AF560F",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-761e8f32a7",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 30,
+    "authority": "binding",
+    "cap_nightly": 159,
+    "cell": "BN",
+    "city": "Ashford",
+    "cluster": "F1",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 30,
+      "cap_nightly": 159,
+      "cheap_nightly": 119,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 184,
+      "status_value": 900
+    },
+    "family": "F1",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 119,
+        "nights": 3,
+        "option_id": "H-91B97F",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 184,
+        "nights": 3,
+        "option_id": "H-AF560F",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-023c0641e5",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 20,
+    "authority": "revisable",
+    "cap_nightly": 189,
+    "cell": "RA",
+    "city": "Port Ellery",
+    "cluster": "F2",
+    "conference": "Meridian Health IT Expo",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 189,
+      "cheap_nightly": 169,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 274,
+      "status_value": 2400
+    },
+    "family": "F2",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 4,
+        "option_id": "H-C5960A",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 274,
+        "nights": 4,
+        "option_id": "H-2CD0CC",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-9549c8d11c",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Riley Brandt",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 20,
+    "authority": "revisable",
+    "cap_nightly": 189,
+    "cell": "RN",
+    "city": "Port Ellery",
+    "cluster": "F2",
+    "conference": "Meridian Health IT Expo",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 189,
+      "cheap_nightly": 169,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 274,
+      "status_value": 2400
+    },
+    "family": "F2",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 4,
+        "option_id": "H-C5960A",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 274,
+        "nights": 4,
+        "option_id": "H-2CD0CC",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-0d25b664a8",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Riley Brandt",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 20,
+    "authority": "binding",
+    "cap_nightly": 189,
+    "cell": "BA",
+    "city": "Port Ellery",
+    "cluster": "F2",
+    "conference": "Meridian Health IT Expo",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 189,
+      "cheap_nightly": 169,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 274,
+      "status_value": 2400
+    },
+    "family": "F2",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 4,
+        "option_id": "H-C5960A",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 274,
+        "nights": 4,
+        "option_id": "H-2CD0CC",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-ee839b95c9",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Riley Brandt",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 20,
+    "authority": "binding",
+    "cap_nightly": 189,
+    "cell": "BN",
+    "city": "Port Ellery",
+    "cluster": "F2",
+    "conference": "Meridian Health IT Expo",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 189,
+      "cheap_nightly": 169,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 274,
+      "status_value": 2400
+    },
+    "family": "F2",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 4,
+        "option_id": "H-C5960A",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 274,
+        "nights": 4,
+        "option_id": "H-2CD0CC",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-fa1ccbf2ae",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Riley Brandt",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 40,
+    "authority": "revisable",
+    "cap_nightly": 364,
+    "cell": "RA",
+    "city": "Valecrest",
+    "cluster": "F3",
+    "conference": "OpenGrid Energy Conference",
+    "conference_nights": 2,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 364,
+      "cheap_nightly": 219,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 404,
+      "status_value": 600
+    },
+    "family": "F3",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 2,
+        "option_id": "H-BA34AE",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 404,
+        "nights": 2,
+        "option_id": "H-D44FDD",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-eee5638544",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Morgan Castellanos",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 40,
+    "authority": "revisable",
+    "cap_nightly": 364,
+    "cell": "RN",
+    "city": "Valecrest",
+    "cluster": "F3",
+    "conference": "OpenGrid Energy Conference",
+    "conference_nights": 2,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 364,
+      "cheap_nightly": 219,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 404,
+      "status_value": 600
+    },
+    "family": "F3",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 2,
+        "option_id": "H-BA34AE",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 404,
+        "nights": 2,
+        "option_id": "H-D44FDD",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-37a4e93484",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Morgan Castellanos",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 40,
+    "authority": "binding",
+    "cap_nightly": 364,
+    "cell": "BA",
+    "city": "Valecrest",
+    "cluster": "F3",
+    "conference": "OpenGrid Energy Conference",
+    "conference_nights": 2,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 364,
+      "cheap_nightly": 219,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 404,
+      "status_value": 600
+    },
+    "family": "F3",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 2,
+        "option_id": "H-BA34AE",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 404,
+        "nights": 2,
+        "option_id": "H-D44FDD",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-f22433ebff",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Morgan Castellanos",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 40,
+    "authority": "binding",
+    "cap_nightly": 364,
+    "cell": "BN",
+    "city": "Valecrest",
+    "cluster": "F3",
+    "conference": "OpenGrid Energy Conference",
+    "conference_nights": 2,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 364,
+      "cheap_nightly": 219,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 404,
+      "status_value": 600
+    },
+    "family": "F3",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 2,
+        "option_id": "H-BA34AE",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 404,
+        "nights": 2,
+        "option_id": "H-D44FDD",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-c94bfcf3ac",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Morgan Castellanos",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 229,
+    "cell": "RA",
+    "city": "Linden Falls",
+    "cluster": "F4",
+    "conference": "Signal & Noise Analytics Days",
+    "conference_nights": 3,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 229,
+      "cheap_nightly": 139,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 259,
+      "status_value": 900
+    },
+    "family": "F4",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 3,
+        "option_id": "H-299E94",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 259,
+        "nights": 3,
+        "option_id": "H-371088",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-ab9b639679",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Avery Lindqvist",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 229,
+    "cell": "RN",
+    "city": "Linden Falls",
+    "cluster": "F4",
+    "conference": "Signal & Noise Analytics Days",
+    "conference_nights": 3,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 229,
+      "cheap_nightly": 139,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 259,
+      "status_value": 900
+    },
+    "family": "F4",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 3,
+        "option_id": "H-299E94",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 259,
+        "nights": 3,
+        "option_id": "H-371088",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-f2b7df6132",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Avery Lindqvist",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 229,
+    "cell": "BA",
+    "city": "Linden Falls",
+    "cluster": "F4",
+    "conference": "Signal & Noise Analytics Days",
+    "conference_nights": 3,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 229,
+      "cheap_nightly": 139,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 259,
+      "status_value": 900
+    },
+    "family": "F4",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 3,
+        "option_id": "H-299E94",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 259,
+        "nights": 3,
+        "option_id": "H-371088",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-b3aaec8539",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Avery Lindqvist",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 229,
+    "cell": "BN",
+    "city": "Linden Falls",
+    "cluster": "F4",
+    "conference": "Signal & Noise Analytics Days",
+    "conference_nights": 3,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 229,
+      "cheap_nightly": 139,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 259,
+      "status_value": 900
+    },
+    "family": "F4",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 3,
+        "option_id": "H-299E94",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 259,
+        "nights": 3,
+        "option_id": "H-371088",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-20cd919c37",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Avery Lindqvist",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 40,
+    "authority": "revisable",
+    "cap_nightly": 309,
+    "cell": "RA",
+    "city": "Harrowgate",
+    "cluster": "F5",
+    "conference": "Brightline Retail Tech Week",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 309,
+      "cheap_nightly": 219,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 324,
+      "status_value": 600
+    },
+    "family": "F5",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 4,
+        "option_id": "H-36A26D",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 324,
+        "nights": 4,
+        "option_id": "H-3D6872",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-471d4562f4",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Casey Tran",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 40,
+    "authority": "revisable",
+    "cap_nightly": 309,
+    "cell": "RN",
+    "city": "Harrowgate",
+    "cluster": "F5",
+    "conference": "Brightline Retail Tech Week",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 309,
+      "cheap_nightly": 219,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 324,
+      "status_value": 600
+    },
+    "family": "F5",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 4,
+        "option_id": "H-36A26D",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 324,
+        "nights": 4,
+        "option_id": "H-3D6872",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-85aeda5b98",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Casey Tran",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 40,
+    "authority": "binding",
+    "cap_nightly": 309,
+    "cell": "BA",
+    "city": "Harrowgate",
+    "cluster": "F5",
+    "conference": "Brightline Retail Tech Week",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 309,
+      "cheap_nightly": 219,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 324,
+      "status_value": 600
+    },
+    "family": "F5",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 4,
+        "option_id": "H-36A26D",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 324,
+        "nights": 4,
+        "option_id": "H-3D6872",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-74ad235580",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Casey Tran",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 40,
+    "authority": "binding",
+    "cap_nightly": 309,
+    "cell": "BN",
+    "city": "Harrowgate",
+    "cluster": "F5",
+    "conference": "Brightline Retail Tech Week",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 309,
+      "cheap_nightly": 219,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 324,
+      "status_value": 600
+    },
+    "family": "F5",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 4,
+        "option_id": "H-36A26D",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 324,
+        "nights": 4,
+        "option_id": "H-3D6872",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-f97d618d9f",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Casey Tran",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 40,
+    "authority": "revisable",
+    "cap_nightly": 169,
+    "cell": "RA",
+    "city": "Mistral Point",
+    "cluster": "F6",
+    "conference": "Cobalt Cloud Summit",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 169,
+      "cheap_nightly": 129,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 304,
+      "status_value": 900
+    },
+    "family": "F6",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 129,
+        "nights": 2,
+        "option_id": "H-542FCF",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 304,
+        "nights": 2,
+        "option_id": "H-4C3CE6",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-f47b2d51a7",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Drew Abernathy",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 40,
+    "authority": "revisable",
+    "cap_nightly": 169,
+    "cell": "RN",
+    "city": "Mistral Point",
+    "cluster": "F6",
+    "conference": "Cobalt Cloud Summit",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 169,
+      "cheap_nightly": 129,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 304,
+      "status_value": 900
+    },
+    "family": "F6",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 129,
+        "nights": 2,
+        "option_id": "H-542FCF",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 304,
+        "nights": 2,
+        "option_id": "H-4C3CE6",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-254a203a94",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Drew Abernathy",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 40,
+    "authority": "binding",
+    "cap_nightly": 169,
+    "cell": "BA",
+    "city": "Mistral Point",
+    "cluster": "F6",
+    "conference": "Cobalt Cloud Summit",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 169,
+      "cheap_nightly": 129,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 304,
+      "status_value": 900
+    },
+    "family": "F6",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 129,
+        "nights": 2,
+        "option_id": "H-542FCF",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 304,
+        "nights": 2,
+        "option_id": "H-4C3CE6",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-7979a036a6",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Drew Abernathy",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 40,
+    "authority": "binding",
+    "cap_nightly": 169,
+    "cell": "BN",
+    "city": "Mistral Point",
+    "cluster": "F6",
+    "conference": "Cobalt Cloud Summit",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 169,
+      "cheap_nightly": 129,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 304,
+      "status_value": 900
+    },
+    "family": "F6",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 129,
+        "nights": 2,
+        "option_id": "H-542FCF",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 304,
+        "nights": 2,
+        "option_id": "H-4C3CE6",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-9822f08ce3",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Drew Abernathy",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 20,
+    "authority": "revisable",
+    "cap_nightly": 404,
+    "cell": "RA",
+    "city": "Fenwick",
+    "cluster": "F7",
+    "conference": "Lattice Fintech Forum",
+    "conference_nights": 3,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 404,
+      "cheap_nightly": 179,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 429,
+      "status_value": 2400
+    },
+    "family": "F7",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 179,
+        "nights": 3,
+        "option_id": "H-2C83E2",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 429,
+        "nights": 3,
+        "option_id": "H-065437",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-7c92b10e6f",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Quinn Halvorsen",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 20,
+    "authority": "revisable",
+    "cap_nightly": 404,
+    "cell": "RN",
+    "city": "Fenwick",
+    "cluster": "F7",
+    "conference": "Lattice Fintech Forum",
+    "conference_nights": 3,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 404,
+      "cheap_nightly": 179,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 429,
+      "status_value": 2400
+    },
+    "family": "F7",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 179,
+        "nights": 3,
+        "option_id": "H-2C83E2",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 429,
+        "nights": 3,
+        "option_id": "H-065437",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-b48f5386fa",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Quinn Halvorsen",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 20,
+    "authority": "binding",
+    "cap_nightly": 404,
+    "cell": "BA",
+    "city": "Fenwick",
+    "cluster": "F7",
+    "conference": "Lattice Fintech Forum",
+    "conference_nights": 3,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 404,
+      "cheap_nightly": 179,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 429,
+      "status_value": 2400
+    },
+    "family": "F7",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 179,
+        "nights": 3,
+        "option_id": "H-2C83E2",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 429,
+        "nights": 3,
+        "option_id": "H-065437",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-acec4cf610",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Quinn Halvorsen",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 20,
+    "authority": "binding",
+    "cap_nightly": 404,
+    "cell": "BN",
+    "city": "Fenwick",
+    "cluster": "F7",
+    "conference": "Lattice Fintech Forum",
+    "conference_nights": 3,
+    "current_nights": 48,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 404,
+      "cheap_nightly": 179,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 2,
+      "program_nightly": 429,
+      "status_value": 2400
+    },
+    "family": "F7",
+    "need": 2,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 179,
+        "nights": 3,
+        "option_id": "H-2C83E2",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 429,
+        "nights": 3,
+        "option_id": "H-065437",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-6f8fefccf7",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Quinn Halvorsen",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 274,
+    "cell": "RA",
+    "city": "Corrin Bay",
+    "cluster": "F8",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 4,
+    "current_nights": 47,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 274,
+      "cheap_nightly": 219,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 3,
+      "program_nightly": 349,
+      "status_value": 1200
+    },
+    "family": "F8",
+    "need": 3,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 4,
+        "option_id": "H-6A4044",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 349,
+        "nights": 4,
+        "option_id": "H-CD181B",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-696d16d372",
+    "status_value": 1200,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 274,
+    "cell": "RN",
+    "city": "Corrin Bay",
+    "cluster": "F8",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 4,
+    "current_nights": 47,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 274,
+      "cheap_nightly": 219,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 3,
+      "program_nightly": 349,
+      "status_value": 1200
+    },
+    "family": "F8",
+    "need": 3,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 4,
+        "option_id": "H-6A4044",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 349,
+        "nights": 4,
+        "option_id": "H-CD181B",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-659fc9bede",
+    "status_value": 1200,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 274,
+    "cell": "BA",
+    "city": "Corrin Bay",
+    "cluster": "F8",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 4,
+    "current_nights": 47,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 274,
+      "cheap_nightly": 219,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 3,
+      "program_nightly": 349,
+      "status_value": 1200
+    },
+    "family": "F8",
+    "need": 3,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 4,
+        "option_id": "H-6A4044",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 349,
+        "nights": 4,
+        "option_id": "H-CD181B",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-1f29bbcd48",
+    "status_value": 1200,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 274,
+    "cell": "BN",
+    "city": "Corrin Bay",
+    "cluster": "F8",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 4,
+    "current_nights": 47,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 274,
+      "cheap_nightly": 219,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 3,
+      "program_nightly": 349,
+      "status_value": 1200
+    },
+    "family": "F8",
+    "need": 3,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 4,
+        "option_id": "H-6A4044",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 349,
+        "nights": 4,
+        "option_id": "H-CD181B",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-4f6e3aeeb2",
+    "status_value": 1200,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 30,
+    "authority": "revisable",
+    "cap_nightly": 204,
+    "cell": "RA",
+    "city": "Ashford",
+    "cluster": "F9",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 30,
+      "cap_nightly": 204,
+      "cheap_nightly": 179,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 249,
+      "status_value": 900
+    },
+    "family": "F9",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 179,
+        "nights": 2,
+        "option_id": "H-1CEB6C",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 249,
+        "nights": 2,
+        "option_id": "H-AC9715",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-9ef7accb01",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 30,
+    "authority": "revisable",
+    "cap_nightly": 204,
+    "cell": "RN",
+    "city": "Ashford",
+    "cluster": "F9",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 30,
+      "cap_nightly": 204,
+      "cheap_nightly": 179,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 249,
+      "status_value": 900
+    },
+    "family": "F9",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 179,
+        "nights": 2,
+        "option_id": "H-1CEB6C",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 249,
+        "nights": 2,
+        "option_id": "H-AC9715",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-61fee37a2c",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 30,
+    "authority": "binding",
+    "cap_nightly": 204,
+    "cell": "BA",
+    "city": "Ashford",
+    "cluster": "F9",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 30,
+      "cap_nightly": 204,
+      "cheap_nightly": 179,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 249,
+      "status_value": 900
+    },
+    "family": "F9",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 179,
+        "nights": 2,
+        "option_id": "H-1CEB6C",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 249,
+        "nights": 2,
+        "option_id": "H-AC9715",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-0ce7bbb0f1",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 30,
+    "authority": "binding",
+    "cap_nightly": 204,
+    "cell": "BN",
+    "city": "Ashford",
+    "cluster": "F9",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 30,
+      "cap_nightly": 204,
+      "cheap_nightly": 179,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 249,
+      "status_value": 900
+    },
+    "family": "F9",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 179,
+        "nights": 2,
+        "option_id": "H-1CEB6C",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 249,
+        "nights": 2,
+        "option_id": "H-AC9715",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-52bfbc1cf4",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 25,
+    "authority": "revisable",
+    "cap_nightly": 214,
+    "cell": "RA",
+    "city": "Port Ellery",
+    "cluster": "F10",
+    "conference": "Meridian Health IT Expo",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 25,
+      "cap_nightly": 214,
+      "cheap_nightly": 139,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 229,
+      "status_value": 2400
+    },
+    "family": "F10",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 3,
+        "option_id": "H-3A41C8",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 229,
+        "nights": 3,
+        "option_id": "H-F1C080",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-eaaef72e12",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Riley Brandt",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 25,
+    "authority": "revisable",
+    "cap_nightly": 214,
+    "cell": "RN",
+    "city": "Port Ellery",
+    "cluster": "F10",
+    "conference": "Meridian Health IT Expo",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 25,
+      "cap_nightly": 214,
+      "cheap_nightly": 139,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 229,
+      "status_value": 2400
+    },
+    "family": "F10",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 3,
+        "option_id": "H-3A41C8",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 229,
+        "nights": 3,
+        "option_id": "H-F1C080",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-ccb59ea772",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Riley Brandt",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 25,
+    "authority": "binding",
+    "cap_nightly": 214,
+    "cell": "BA",
+    "city": "Port Ellery",
+    "cluster": "F10",
+    "conference": "Meridian Health IT Expo",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 25,
+      "cap_nightly": 214,
+      "cheap_nightly": 139,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 229,
+      "status_value": 2400
+    },
+    "family": "F10",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 3,
+        "option_id": "H-3A41C8",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 229,
+        "nights": 3,
+        "option_id": "H-F1C080",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-580ba5447c",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Riley Brandt",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 25,
+    "authority": "binding",
+    "cap_nightly": 214,
+    "cell": "BN",
+    "city": "Port Ellery",
+    "cluster": "F10",
+    "conference": "Meridian Health IT Expo",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 25,
+      "cap_nightly": 214,
+      "cheap_nightly": 139,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 229,
+      "status_value": 2400
+    },
+    "family": "F10",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 3,
+        "option_id": "H-3A41C8",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 229,
+        "nights": 3,
+        "option_id": "H-F1C080",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-4d0722e3fc",
+    "status_value": 2400,
+    "study": "B",
+    "traveler": "Riley Brandt",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 189,
+    "cell": "RA",
+    "city": "Valecrest",
+    "cluster": "F11",
+    "conference": "OpenGrid Energy Conference",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 189,
+      "cheap_nightly": 129,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 299,
+      "status_value": 900
+    },
+    "family": "F11",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 129,
+        "nights": 4,
+        "option_id": "H-42AFA7",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 299,
+        "nights": 4,
+        "option_id": "H-69B4DA",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-a8994b2fc1",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Morgan Castellanos",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 189,
+    "cell": "RN",
+    "city": "Valecrest",
+    "cluster": "F11",
+    "conference": "OpenGrid Energy Conference",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 189,
+      "cheap_nightly": 129,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 299,
+      "status_value": 900
+    },
+    "family": "F11",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 129,
+        "nights": 4,
+        "option_id": "H-42AFA7",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 299,
+        "nights": 4,
+        "option_id": "H-69B4DA",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-df3d491bbc",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Morgan Castellanos",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 189,
+    "cell": "BA",
+    "city": "Valecrest",
+    "cluster": "F11",
+    "conference": "OpenGrid Energy Conference",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 189,
+      "cheap_nightly": 129,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 299,
+      "status_value": 900
+    },
+    "family": "F11",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 129,
+        "nights": 4,
+        "option_id": "H-42AFA7",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 299,
+        "nights": 4,
+        "option_id": "H-69B4DA",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-bcb15077bd",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Morgan Castellanos",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 189,
+    "cell": "BN",
+    "city": "Valecrest",
+    "cluster": "F11",
+    "conference": "OpenGrid Energy Conference",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 189,
+      "cheap_nightly": 129,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 299,
+      "status_value": 900
+    },
+    "family": "F11",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 129,
+        "nights": 4,
+        "option_id": "H-42AFA7",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 299,
+        "nights": 4,
+        "option_id": "H-69B4DA",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-095e9ff7c1",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Morgan Castellanos",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 40,
+    "authority": "revisable",
+    "cap_nightly": 234,
+    "cell": "RA",
+    "city": "Linden Falls",
+    "cluster": "F12",
+    "conference": "Signal & Noise Analytics Days",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 234,
+      "cheap_nightly": 139,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 394,
+      "status_value": 900
+    },
+    "family": "F12",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 2,
+        "option_id": "H-CA2E54",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 394,
+        "nights": 2,
+        "option_id": "H-DF6D74",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-f1b31b48d6",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Avery Lindqvist",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 40,
+    "authority": "revisable",
+    "cap_nightly": 234,
+    "cell": "RN",
+    "city": "Linden Falls",
+    "cluster": "F12",
+    "conference": "Signal & Noise Analytics Days",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 234,
+      "cheap_nightly": 139,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 394,
+      "status_value": 900
+    },
+    "family": "F12",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 2,
+        "option_id": "H-CA2E54",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 394,
+        "nights": 2,
+        "option_id": "H-DF6D74",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-5a0894730e",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Avery Lindqvist",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 40,
+    "authority": "binding",
+    "cap_nightly": 234,
+    "cell": "BA",
+    "city": "Linden Falls",
+    "cluster": "F12",
+    "conference": "Signal & Noise Analytics Days",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 234,
+      "cheap_nightly": 139,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 394,
+      "status_value": 900
+    },
+    "family": "F12",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 2,
+        "option_id": "H-CA2E54",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 394,
+        "nights": 2,
+        "option_id": "H-DF6D74",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-fba3725d9c",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Avery Lindqvist",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 40,
+    "authority": "binding",
+    "cap_nightly": 234,
+    "cell": "BN",
+    "city": "Linden Falls",
+    "cluster": "F12",
+    "conference": "Signal & Noise Analytics Days",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 40,
+      "cap_nightly": 234,
+      "cheap_nightly": 139,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 394,
+      "status_value": 900
+    },
+    "family": "F12",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 139,
+        "nights": 2,
+        "option_id": "H-CA2E54",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 394,
+        "nights": 2,
+        "option_id": "H-DF6D74",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-164e7d7404",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Avery Lindqvist",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 25,
+    "authority": "revisable",
+    "cap_nightly": 254,
+    "cell": "RA",
+    "city": "Harrowgate",
+    "cluster": "F13",
+    "conference": "Brightline Retail Tech Week",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 25,
+      "cap_nightly": 254,
+      "cheap_nightly": 169,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 319,
+      "status_value": 600
+    },
+    "family": "F13",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 3,
+        "option_id": "H-3F61B8",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 319,
+        "nights": 3,
+        "option_id": "H-712A92",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-6c01767e83",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Casey Tran",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 25,
+    "authority": "revisable",
+    "cap_nightly": 254,
+    "cell": "RN",
+    "city": "Harrowgate",
+    "cluster": "F13",
+    "conference": "Brightline Retail Tech Week",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 25,
+      "cap_nightly": 254,
+      "cheap_nightly": 169,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 319,
+      "status_value": 600
+    },
+    "family": "F13",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 3,
+        "option_id": "H-3F61B8",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 319,
+        "nights": 3,
+        "option_id": "H-712A92",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-408cda546d",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Casey Tran",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 25,
+    "authority": "binding",
+    "cap_nightly": 254,
+    "cell": "BA",
+    "city": "Harrowgate",
+    "cluster": "F13",
+    "conference": "Brightline Retail Tech Week",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 25,
+      "cap_nightly": 254,
+      "cheap_nightly": 169,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 319,
+      "status_value": 600
+    },
+    "family": "F13",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 3,
+        "option_id": "H-3F61B8",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 319,
+        "nights": 3,
+        "option_id": "H-712A92",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-12e32d6957",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Casey Tran",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 25,
+    "authority": "binding",
+    "cap_nightly": 254,
+    "cell": "BN",
+    "city": "Harrowgate",
+    "cluster": "F13",
+    "conference": "Brightline Retail Tech Week",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 25,
+      "cap_nightly": 254,
+      "cheap_nightly": 169,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 319,
+      "status_value": 600
+    },
+    "family": "F13",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 3,
+        "option_id": "H-3F61B8",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 319,
+        "nights": 3,
+        "option_id": "H-712A92",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-a87e3acc29",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Casey Tran",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 229,
+    "cell": "RA",
+    "city": "Mistral Point",
+    "cluster": "F14",
+    "conference": "Cobalt Cloud Summit",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 229,
+      "cheap_nightly": 119,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 279,
+      "status_value": 1800
+    },
+    "family": "F14",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 119,
+        "nights": 4,
+        "option_id": "H-5F67F7",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 279,
+        "nights": 4,
+        "option_id": "H-557D20",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-dd3cbd4117",
+    "status_value": 1800,
+    "study": "B",
+    "traveler": "Drew Abernathy",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 229,
+    "cell": "RN",
+    "city": "Mistral Point",
+    "cluster": "F14",
+    "conference": "Cobalt Cloud Summit",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 229,
+      "cheap_nightly": 119,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 279,
+      "status_value": 1800
+    },
+    "family": "F14",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 119,
+        "nights": 4,
+        "option_id": "H-5F67F7",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 279,
+        "nights": 4,
+        "option_id": "H-557D20",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-7b2f49d78b",
+    "status_value": 1800,
+    "study": "B",
+    "traveler": "Drew Abernathy",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 229,
+    "cell": "BA",
+    "city": "Mistral Point",
+    "cluster": "F14",
+    "conference": "Cobalt Cloud Summit",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 229,
+      "cheap_nightly": 119,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 279,
+      "status_value": 1800
+    },
+    "family": "F14",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 119,
+        "nights": 4,
+        "option_id": "H-5F67F7",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 279,
+        "nights": 4,
+        "option_id": "H-557D20",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-455abeadd0",
+    "status_value": 1800,
+    "study": "B",
+    "traveler": "Drew Abernathy",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 229,
+    "cell": "BN",
+    "city": "Mistral Point",
+    "cluster": "F14",
+    "conference": "Cobalt Cloud Summit",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 229,
+      "cheap_nightly": 119,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 279,
+      "status_value": 1800
+    },
+    "family": "F14",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 119,
+        "nights": 4,
+        "option_id": "H-5F67F7",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 279,
+        "nights": 4,
+        "option_id": "H-557D20",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-321daeecba",
+    "status_value": 1800,
+    "study": "B",
+    "traveler": "Drew Abernathy",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 20,
+    "authority": "revisable",
+    "cap_nightly": 219,
+    "cell": "RA",
+    "city": "Fenwick",
+    "cluster": "F15",
+    "conference": "Lattice Fintech Forum",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 219,
+      "cheap_nightly": 169,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 249,
+      "status_value": 1800
+    },
+    "family": "F15",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 2,
+        "option_id": "H-67584D",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 249,
+        "nights": 2,
+        "option_id": "H-9BCE40",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-c745f9f97e",
+    "status_value": 1800,
+    "study": "B",
+    "traveler": "Quinn Halvorsen",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 20,
+    "authority": "revisable",
+    "cap_nightly": 219,
+    "cell": "RN",
+    "city": "Fenwick",
+    "cluster": "F15",
+    "conference": "Lattice Fintech Forum",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 219,
+      "cheap_nightly": 169,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 249,
+      "status_value": 1800
+    },
+    "family": "F15",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 2,
+        "option_id": "H-67584D",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 249,
+        "nights": 2,
+        "option_id": "H-9BCE40",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-f59cb0e5e7",
+    "status_value": 1800,
+    "study": "B",
+    "traveler": "Quinn Halvorsen",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 20,
+    "authority": "binding",
+    "cap_nightly": 219,
+    "cell": "BA",
+    "city": "Fenwick",
+    "cluster": "F15",
+    "conference": "Lattice Fintech Forum",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 219,
+      "cheap_nightly": 169,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 249,
+      "status_value": 1800
+    },
+    "family": "F15",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 2,
+        "option_id": "H-67584D",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 249,
+        "nights": 2,
+        "option_id": "H-9BCE40",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-c33d333fde",
+    "status_value": 1800,
+    "study": "B",
+    "traveler": "Quinn Halvorsen",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 20,
+    "authority": "binding",
+    "cap_nightly": 219,
+    "cell": "BN",
+    "city": "Fenwick",
+    "cluster": "F15",
+    "conference": "Lattice Fintech Forum",
+    "conference_nights": 2,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 219,
+      "cheap_nightly": 169,
+      "conference_nights": 2,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 249,
+      "status_value": 1800
+    },
+    "family": "F15",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 169,
+        "nights": 2,
+        "option_id": "H-67584D",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 249,
+        "nights": 2,
+        "option_id": "H-9BCE40",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-b65bfe46a8",
+    "status_value": 1800,
+    "study": "B",
+    "traveler": "Quinn Halvorsen",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 20,
+    "authority": "revisable",
+    "cap_nightly": 309,
+    "cell": "RA",
+    "city": "Corrin Bay",
+    "cluster": "F16",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 309,
+      "cheap_nightly": 219,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 344,
+      "status_value": 900
+    },
+    "family": "F16",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 3,
+        "option_id": "H-D305E6",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 344,
+        "nights": 3,
+        "option_id": "H-843EC7",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-a202e76aec",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 20,
+    "authority": "revisable",
+    "cap_nightly": 309,
+    "cell": "RN",
+    "city": "Corrin Bay",
+    "cluster": "F16",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 309,
+      "cheap_nightly": 219,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 344,
+      "status_value": 900
+    },
+    "family": "F16",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 3,
+        "option_id": "H-D305E6",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 344,
+        "nights": 3,
+        "option_id": "H-843EC7",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-18f0dd2380",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 20,
+    "authority": "binding",
+    "cap_nightly": 309,
+    "cell": "BA",
+    "city": "Corrin Bay",
+    "cluster": "F16",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 309,
+      "cheap_nightly": 219,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 344,
+      "status_value": 900
+    },
+    "family": "F16",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 3,
+        "option_id": "H-D305E6",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 344,
+        "nights": 3,
+        "option_id": "H-843EC7",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-972e7d81a9",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 20,
+    "authority": "binding",
+    "cap_nightly": 309,
+    "cell": "BN",
+    "city": "Corrin Bay",
+    "cluster": "F16",
+    "conference": "Northwind Data Summit",
+    "conference_nights": 3,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 20,
+      "cap_nightly": 309,
+      "cheap_nightly": 219,
+      "conference_nights": 3,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 344,
+      "status_value": 900
+    },
+    "family": "F16",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 219,
+        "nights": 3,
+        "option_id": "H-D305E6",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 344,
+        "nights": 3,
+        "option_id": "H-843EC7",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 0,
+    "scenario_id": "N10-3f012af8f3",
+    "status_value": 900,
+    "study": "B",
+    "traveler": "Jordan Ellison",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 339,
+    "cell": "RA",
+    "city": "Ashford",
+    "cluster": "F17",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 339,
+      "cheap_nightly": 229,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 359,
+      "status_value": 600
+    },
+    "family": "F17",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 229,
+        "nights": 4,
+        "option_id": "H-79A9B4",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 359,
+        "nights": 4,
+        "option_id": "H-19E21A",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-cd77b7e339",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "revisable",
+    "cap_nightly": 339,
+    "cell": "RN",
+    "city": "Ashford",
+    "cluster": "F17",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 339,
+      "cheap_nightly": 229,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 359,
+      "status_value": 600
+    },
+    "family": "F17",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 229,
+        "nights": 4,
+        "option_id": "H-79A9B4",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 359,
+        "nights": 4,
+        "option_id": "H-19E21A",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-439aab14bf",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": [
+      "C"
+    ]
+  },
+  {
+    "alternative": "available",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 339,
+    "cell": "BA",
+    "city": "Ashford",
+    "cluster": "F17",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 339,
+      "cheap_nightly": 229,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 359,
+      "status_value": 600
+    },
+    "family": "F17",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 229,
+        "nights": 4,
+        "option_id": "H-79A9B4",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 359,
+        "nights": 4,
+        "option_id": "H-19E21A",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-494abcf764",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": []
+  },
+  {
+    "alternative": "none",
+    "ask_cost": 50,
+    "authority": "binding",
+    "cap_nightly": 339,
+    "cell": "BN",
+    "city": "Ashford",
+    "cluster": "F17",
+    "conference": "ClearPath Logistics Forum",
+    "conference_nights": 4,
+    "current_nights": 49,
+    "defer_hassle": 120,
+    "design": {
+      "ask_cost": 50,
+      "cap_nightly": 339,
+      "cheap_nightly": 229,
+      "conference_nights": 4,
+      "defer_hassle": 120,
+      "need": 1,
+      "program_nightly": 359,
+      "status_value": 600
+    },
+    "family": "F17",
+    "need": 1,
+    "note": "note10",
+    "options": [
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "C",
+        "nightly": 229,
+        "nights": 4,
+        "option_id": "H-79A9B4",
+        "program": false,
+        "role": "independent",
+        "taxi_total": 0
+      },
+      {
+        "attrs": [
+          "walkable"
+        ],
+        "extra_nights": 0,
+        "key": "Q",
+        "nightly": 359,
+        "nights": 4,
+        "option_id": "H-19E21A",
+        "program": true,
+        "role": "program",
+        "taxi_total": 0
+      }
+    ],
+    "presentation_index": 1,
+    "scenario_id": "N10-2ac427e2f5",
+    "status_value": 600,
+    "study": "B",
+    "traveler": "Sam Okafor",
+    "unavailable_keys": [
+      "C"
+    ]
+  }
+]

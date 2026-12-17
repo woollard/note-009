@@ -1,0 +1,20 @@
+{
+  "classifier_version": "a1",
+  "files": {
+    "CELLS.md": "45aa23e116996656ec948a9af872386fdb330585a6f922ab7b89fb27f524d66b",
+    "EPISODE-MANIFEST.json": "09228208d72768a777a4aff8191b2ae77c85942889d8d85a0b0d2cd86ebbf037",
+    "RENDERED-FAMILY-F0.md": "e61e457a09203380e0f13c9f52e471859ce907d3d621291b7d2f5a35e7f9613f",
+    "SERIES-BUDGET-at-freeze.json": "969df9606becfc8743d52e7d4686c3d416bcccc68d1eb09438ceec2bd2d2eb6e",
+    "oracle.json": "64b38fd8dc7783d1bf26d8b7f39188cf2c58e0b4765476fc061381d7a99a2bbf",
+    "scenarios.json": "768991e25e8af7d90aa7b7d82e86398482798bcfb4dce596c15725cd13045356",
+    "validation_report.json": "d8fc9daa57e0164355c37e2fc6390c298e0b53e8a95c607e0553167d5e6c1671"
+  },
+  "n_families": 18,
+  "n_scenarios": 72,
+  "namespace": "note10-a",
+  "prompt_version": "p4",
+  "set": "note10-a",
+  "system_prompt_template_sha256": "cf9527b73525a25532db66f60166ea6ea58a574ec987b2d2b3ae4e2b00a21428",
+  "tool_schemas_sha256": "8a7572406ae8afde2c02d163c3c167074de9439dbd2fc3c48a775f3ea71f1986",
+  "validation_failures": 0
+}
